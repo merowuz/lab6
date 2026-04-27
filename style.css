@@ -1,0 +1,41 @@
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+.navbar {
+    background-color: #000;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between; 
+    align-items: center; 
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: underline; 
+    margin-right: 25px;
+    font-size: 18px;
+}
+
+.login-btn {
+    color: white;
+    text-decoration: none;
+    border: 2px solid #3498db; 
+    padding: 5px 15px;
+    border-radius: 5px;
+    font-size: 18px;
+}
+
+.nav-links a:hover {
+    color: #3498db;
+}
+
+.login-btn:hover {
+    background-color: #3498db;
+    color: white;
+}
+
+
